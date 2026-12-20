@@ -1,0 +1,21 @@
+﻿# KiCad local state and generated files
+*.kicad_prl
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_pro-bak
+*.lck
+~*.lck
+*.bak
+*-backups/
+*.kicad_pcb.lck
+*-cache.lib
+fp-info-cache
+__pycache__/
+*.pyc
+*.pdf
+*.gbr
+*.gbrjob
+*.drl
+*.zip
+.DS_Store
+Thumbs.db

@@ -1,0 +1,108 @@
+﻿Type,Identifier,Instances,Requirement
+Schematic symbol,Connector:Barrel_Jack,1,KiCad 10; embedded symbol; review warnings
+Schematic symbol,Connector:TestPoint,10,KiCad 10; embedded symbol; review warnings
+Schematic symbol,Connector:USB_A,4,KiCad 10; embedded symbol; review warnings
+Schematic symbol,Connector:USB_C_Receptacle_USB2.0_16P,2,KiCad 10; embedded symbol; review warnings
+Schematic symbol,Connector_Generic:Conn_01x02,30,KiCad 10; embedded symbol; review warnings
+Schematic symbol,Connector_Generic:Conn_01x04,1,KiCad 10; embedded symbol; review warnings
+Schematic symbol,Connector_Generic:Conn_01x06,2,KiCad 10; embedded symbol; review warnings
+Schematic symbol,Connector_Generic:Conn_02x05_Odd_Even,1,KiCad 10; embedded symbol; review warnings
+Schematic symbol,Device:C,72,KiCad 10; embedded symbol; review warnings
+Schematic symbol,Device:C_Polarized,8,KiCad 10; embedded symbol; review warnings
+Schematic symbol,Device:D_Schottky,1,KiCad 10; embedded symbol; review warnings
+Schematic symbol,Device:D_TVS,7,KiCad 10; embedded symbol; review warnings
+Schematic symbol,Device:Fuse,2,KiCad 10; embedded symbol; review warnings
+Schematic symbol,Device:L,2,KiCad 10; embedded symbol; review warnings
+Schematic symbol,Device:LED,14,KiCad 10; embedded symbol; review warnings
+Schematic symbol,Device:Polyfuse,26,KiCad 10; embedded symbol; review warnings
+Schematic symbol,Device:R,54,KiCad 10; embedded symbol; review warnings
+Schematic symbol,MCU_ST_STM32G0:STM32G071KBTx,1,KiCad 10; embedded symbol; review warnings
+Schematic symbol,Mechanical:Fiducial,3,KiCad 10; embedded symbol; review warnings
+Schematic symbol,Mechanical:MountingHole_Pad,4,KiCad 10; embedded symbol; review warnings
+Schematic symbol,Power_Management:INA3221,2,KiCad 10; embedded symbol; review warnings
+Schematic symbol,Power_Management:LM74700,2,KiCad 10; embedded symbol; review warnings
+Schematic symbol,Power_Management:TPS2592xx,2,KiCad 10; embedded symbol; review warnings
+Schematic symbol,Regulator_Linear:LM2936-3.3,1,KiCad 10; embedded symbol; review warnings
+Schematic symbol,Regulator_Linear:LP5907MFX-3.3,1,KiCad 10; embedded symbol; review warnings
+Schematic symbol,Regulator_Switching:LMR33630ADDA,2,KiCad 10; embedded symbol; review warnings
+Schematic symbol,Regulator_Switching:LMZ13608,3,KiCad 10; embedded symbol; review warnings
+Schematic symbol,Sensor_Temperature:TMP117xxDRV,1,KiCad 10; embedded symbol; review warnings
+Schematic symbol,Switch:SW_Push,1,KiCad 10; embedded symbol; review warnings
+Schematic symbol,Transistor_FET:2N7002,1,KiCad 10; embedded symbol; review warnings
+Schematic symbol,Transistor_FET:FDS9435A,1,KiCad 10; embedded symbol; review warnings
+Schematic symbol,Transistor_FET:PSMN5R2-60YL,2,KiCad 10; embedded symbol; review warnings
+PCB footprint,Button_Switch_SMD:SW_SPST_TL3342,1,KiCad 10; embedded footprint; review geometry
+PCB footprint,Capacitor_SMD:CP_Elec_8x10,8,KiCad 10; embedded footprint; review geometry
+PCB footprint,Capacitor_SMD:C_0805_2012Metric,23,KiCad 10; embedded footprint; review geometry
+PCB footprint,Capacitor_SMD:C_1206_3216Metric,3,KiCad 10; embedded footprint; review geometry
+PCB footprint,Capacitor_SMD:C_1210_3225Metric,46,KiCad 10; embedded footprint; review geometry
+PCB footprint,Connector_AMASS:AMASS_XT60-M_1x02_P7.20mm_Vertical,1,KiCad 10; embedded footprint; review geometry
+PCB footprint,Connector_BarrelJack:BarrelJack_CUI_PJ-063AH_Horizontal,1,KiCad 10; embedded footprint; review geometry
+PCB footprint,Connector_JST:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal,2,KiCad 10; embedded footprint; review geometry
+PCB footprint,Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal,1,KiCad 10; embedded footprint; review geometry
+PCB footprint,Connector_JST:JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal,2,KiCad 10; embedded footprint; review geometry
+PCB footprint,Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD,1,KiCad 10; embedded footprint; review geometry
+PCB footprint,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,22,KiCad 10; embedded footprint; review geometry
+PCB footprint,Connector_USB:USB_A_TE_292303-7_Horizontal,4,KiCad 10; embedded footprint; review geometry
+PCB footprint,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,2,KiCad 10; embedded footprint; review geometry
+PCB footprint,Diode_SMD:D_SMA,6,KiCad 10; embedded footprint; review geometry
+PCB footprint,Diode_SMD:D_SMB,2,KiCad 10; embedded footprint; review geometry
+PCB footprint,Fiducial:Fiducial_1mm_Mask2mm,3,KiCad 10; embedded footprint; review geometry
+PCB footprint,Fuse:Fuse_1206_3216Metric,20,KiCad 10; embedded footprint; review geometry
+PCB footprint,Fuse:Fuse_1210_3225Metric,6,KiCad 10; embedded footprint; review geometry
+PCB footprint,Fuse:Fuseholder_Blade_Mini_Keystone_3568,2,KiCad 10; embedded footprint; review geometry
+PCB footprint,Inductor_SMD:L_Coilcraft_XAL7030-682,2,KiCad 10; embedded footprint; review geometry
+PCB footprint,LED_SMD:LED_0805_2012Metric,14,KiCad 10; embedded footprint; review geometry
+PCB footprint,MountingHole:MountingHole_3.2mm_M3_Pad_Via,4,KiCad 10; embedded footprint; review geometry
+PCB footprint,Package_DFN_QFN:Texas_RGV0016A_VQFN-16-1EP_4x4mm_P0.65mm_EP2.1x2.1mm,2,KiCad 10; embedded footprint; review geometry
+PCB footprint,Package_QFP:LQFP-32_7x7mm_P0.8mm,1,KiCad 10; embedded footprint; review geometry
+PCB footprint,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,1,KiCad 10; embedded footprint; review geometry
+PCB footprint,Package_SO:Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias,2,KiCad 10; embedded footprint; review geometry
+PCB footprint,Package_SON:VSON-10-1EP_3x3mm_P0.5mm_EP1.65x2.4mm_ThermalVias,2,KiCad 10; embedded footprint; review geometry
+PCB footprint,Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm,1,KiCad 10; embedded footprint; review geometry
+PCB footprint,Package_TO_SOT_SMD:LFPAK56,2,KiCad 10; embedded footprint; review geometry
+PCB footprint,Package_TO_SOT_SMD:SOT-223-3_TabPin2,1,KiCad 10; embedded footprint; review geometry
+PCB footprint,Package_TO_SOT_SMD:SOT-23,1,KiCad 10; embedded footprint; review geometry
+PCB footprint,Package_TO_SOT_SMD:SOT-23-5,1,KiCad 10; embedded footprint; review geometry
+PCB footprint,Package_TO_SOT_SMD:SOT-23-6,2,KiCad 10; embedded footprint; review geometry
+PCB footprint,Package_TO_SOT_SMD:Texas_NDY0011A,3,KiCad 10; embedded footprint; review geometry
+PCB footprint,Resistor_SMD:R_0805_2012Metric,48,KiCad 10; embedded footprint; review geometry
+PCB footprint,Resistor_SMD:R_2512_6332Metric,6,KiCad 10; embedded footprint; review geometry
+PCB footprint,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",5,KiCad 10; embedded footprint; review geometry
+PCB footprint,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm,10,KiCad 10; embedded footprint; review geometry
+3D model,${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_SPST_TL3342.step,1,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/CP_Elec_8x10.step,8,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step,23,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step,3,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step,46,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Connector_AMASS.3dshapes/AMASS_XT60-M_1x02_P7.2mm_Vertical.step,1,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Connector_BarrelJack.3dshapes/BarrelJack_CUI_PJ-063AH_Horizontal.step,1,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal.step,2,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal.step,1,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal.step,2,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Connector_PinHeader_1.27mm.3dshapes/PinHeader_2x05_P1.27mm_Vertical_SMD.step,1,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step,22,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_A_TE_292303-7_Horizontal.step,4,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step,2,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMA.step,6,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMB.step,2,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1206_3216Metric.step,20,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1210_3225Metric.step,6,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuseholder_Blade_Mini_Keystone_3568.step,2,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Coilcraft_XAL7030-682.step,2,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0805_2012Metric.step,14,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/Texas_RSA_VQFN-16-1EP_4x4mm_P0.65mm_EP2.7x2.7mm.step,2,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Package_QFP.3dshapes/LQFP-32_7x7mm_P0.8mm.step,1,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm.step,2,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step,1,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/VSON-10-1EP_3x3mm_P0.5mm_EP1.65x2.4mm.step,2,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm.step,1,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/LFPAK56.step,2,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-223.step,1,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step,1,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step,2,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step,1,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step,48,KiCad 10 model library
+3D model,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_2512_6332Metric.step,6,KiCad 10 model library
+3D model,"${KICAD10_3DMODEL_DIR}/TerminalBlock_Phoenix.3dshapes/TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal.step",5,KiCad 10 model library
+3D model,${KIPRJMOD}/3dmodels/Texas_NDY0011A.wrl,3,Project-local included model

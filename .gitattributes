@@ -1,0 +1,7 @@
+# Preserve exact EDA source bytes across operating systems.
+*.kicad_pcb -text
+*.kicad_sch -text
+*.kicad_pro -text
+*.wrl -text
+*.csv -text
+*.png binary

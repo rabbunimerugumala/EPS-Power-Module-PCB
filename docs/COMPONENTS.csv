@@ -1,0 +1,265 @@
+﻿Reference,Quantity,Value,MPN candidate,Rating field,KiCad symbol,KiCad footprint,Schematic description,Datasheet field,Sourcing status
+C1,1,100uF,,35 V,Device:C_Polarized,Capacitor_SMD:CP_Elec_8x10,"Aluminium polymer (low ESR, cold tolerant)",,Review required; no approved procurement list
+C2,1,100uF,,35 V,Device:C_Polarized,Capacitor_SMD:CP_Elec_8x10,"Aluminium polymer (low ESR, cold tolerant)",,Review required; no approved procurement list
+C3,1,10uF,,50 V X7R,Device:C,Capacitor_SMD:C_1210_3225Metric,,,Review required; no approved procurement list
+C4,1,10uF,,50 V X7R,Device:C,Capacitor_SMD:C_1210_3225Metric,,,Review required; no approved procurement list
+C5,1,10uF,,50 V X7R,Device:C,Capacitor_SMD:C_1210_3225Metric,,,Review required; no approved procurement list
+C6,1,10uF,,50 V X7R,Device:C,Capacitor_SMD:C_1210_3225Metric,,,Review required; no approved procurement list
+C7,1,100nF,,50 V X7R,Device:C,Capacitor_SMD:C_0805_2012Metric,LM74700 charge pump,,Review required; no approved procurement list
+C8,1,100nF,,50 V X7R,Device:C,Capacitor_SMD:C_0805_2012Metric,LM74700 charge pump,,Review required; no approved procurement list
+C10,1,10uF,,50 V X7R,Device:C,Capacitor_SMD:C_1210_3225Metric,Module input,,Review required; no approved procurement list
+C11,1,10uF,,50 V X7R,Device:C,Capacitor_SMD:C_1210_3225Metric,Module input,,Review required; no approved procurement list
+C12,1,10uF,,50 V X7R,Device:C,Capacitor_SMD:C_1210_3225Metric,Module input,,Review required; no approved procurement list
+C13,1,10uF,,50 V X7R,Device:C,Capacitor_SMD:C_1210_3225Metric,Module input,,Review required; no approved procurement list
+C14,1,470nF,,16 V X7R,Device:C,Capacitor_SMD:C_0805_2012Metric,Soft-start (verify),,Review required; no approved procurement list
+C15,1,47uF,,10 V X5R,Device:C,Capacitor_SMD:C_1210_3225Metric,Output ceramic,,Review required; no approved procurement list
+C16,1,47uF,,10 V X5R,Device:C,Capacitor_SMD:C_1210_3225Metric,Output ceramic,,Review required; no approved procurement list
+C17,1,47uF,,10 V X5R,Device:C,Capacitor_SMD:C_1210_3225Metric,Output ceramic,,Review required; no approved procurement list
+C18,1,47uF,,10 V X5R,Device:C,Capacitor_SMD:C_1210_3225Metric,Output ceramic,,Review required; no approved procurement list
+C19,1,220uF,,10 V,Device:C_Polarized,Capacitor_SMD:CP_Elec_8x10,"Aluminium polymer (low ESR, cold tolerant)",,Review required; no approved procurement list
+C20,1,10uF,,50 V X7R,Device:C,Capacitor_SMD:C_1210_3225Metric,Module input,,Review required; no approved procurement list
+C21,1,10uF,,50 V X7R,Device:C,Capacitor_SMD:C_1210_3225Metric,Module input,,Review required; no approved procurement list
+C22,1,10uF,,50 V X7R,Device:C,Capacitor_SMD:C_1210_3225Metric,Module input,,Review required; no approved procurement list
+C23,1,10uF,,50 V X7R,Device:C,Capacitor_SMD:C_1210_3225Metric,Module input,,Review required; no approved procurement list
+C24,1,470nF,,16 V X7R,Device:C,Capacitor_SMD:C_0805_2012Metric,Soft-start (verify),,Review required; no approved procurement list
+C25,1,47uF,,10 V X5R,Device:C,Capacitor_SMD:C_1210_3225Metric,Output ceramic,,Review required; no approved procurement list
+C26,1,47uF,,10 V X5R,Device:C,Capacitor_SMD:C_1210_3225Metric,Output ceramic,,Review required; no approved procurement list
+C27,1,47uF,,10 V X5R,Device:C,Capacitor_SMD:C_1210_3225Metric,Output ceramic,,Review required; no approved procurement list
+C28,1,47uF,,10 V X5R,Device:C,Capacitor_SMD:C_1210_3225Metric,Output ceramic,,Review required; no approved procurement list
+C29,1,220uF,,10 V,Device:C_Polarized,Capacitor_SMD:CP_Elec_8x10,"Aluminium polymer (low ESR, cold tolerant)",,Review required; no approved procurement list
+C30,1,10uF,,50 V X7R,Device:C,Capacitor_SMD:C_1210_3225Metric,,,Review required; no approved procurement list
+C31,1,10uF,,50 V X7R,Device:C,Capacitor_SMD:C_1210_3225Metric,,,Review required; no approved procurement list
+C32,1,10uF,,50 V X7R,Device:C,Capacitor_SMD:C_1210_3225Metric,,,Review required; no approved procurement list
+C33,1,10uF,,50 V X7R,Device:C,Capacitor_SMD:C_1210_3225Metric,,,Review required; no approved procurement list
+C34,1,470nF,,16 V X7R,Device:C,Capacitor_SMD:C_0805_2012Metric,Soft-start (verify),,Review required; no approved procurement list
+C35,1,47uF,,10 V X5R,Device:C,Capacitor_SMD:C_1210_3225Metric,,,Review required; no approved procurement list
+C36,1,47uF,,10 V X5R,Device:C,Capacitor_SMD:C_1210_3225Metric,,,Review required; no approved procurement list
+C37,1,47uF,,10 V X5R,Device:C,Capacitor_SMD:C_1210_3225Metric,,,Review required; no approved procurement list
+C38,1,47uF,,10 V X5R,Device:C,Capacitor_SMD:C_1210_3225Metric,,,Review required; no approved procurement list
+C39,1,220uF,,10 V,Device:C_Polarized,Capacitor_SMD:CP_Elec_8x10,"Aluminium polymer (low ESR, cold tolerant)",,Review required; no approved procurement list
+C40,1,22nF,,,Device:C,Capacitor_SMD:C_0805_2012Metric,eFuse slew (verify),,Review required; no approved procurement list
+C41,1,47uF,,10 V X5R,Device:C,Capacitor_SMD:C_1210_3225Metric,,,Review required; no approved procurement list
+C42,1,22nF,,,Device:C,Capacitor_SMD:C_0805_2012Metric,eFuse slew (verify),,Review required; no approved procurement list
+C43,1,220uF,,10 V,Device:C_Polarized,Capacitor_SMD:CP_Elec_8x10,USB VBUS bulk,,Review required; no approved procurement list
+C44,1,1uF,,16 V X7R,Device:C,Capacitor_SMD:C_0805_2012Metric,,,Review required; no approved procurement list
+C45,1,1uF,,16 V X7R,Device:C,Capacitor_SMD:C_0805_2012Metric,,,Review required; no approved procurement list
+C46,1,10uF,,10 V X7R,Device:C,Capacitor_SMD:C_1206_3216Metric,,,Review required; no approved procurement list
+C50,1,10uF,,50 V X7R,Device:C,Capacitor_SMD:C_1210_3225Metric,,,Review required; no approved procurement list
+C51,1,10uF,,50 V X7R,Device:C,Capacitor_SMD:C_1210_3225Metric,,,Review required; no approved procurement list
+C52,1,100nF,,50 V X7R,Device:C,Capacitor_SMD:C_0805_2012Metric,HF bypass at VIN pin,,Review required; no approved procurement list
+C53,1,1uF,,16 V X7R,Device:C,Capacitor_SMD:C_0805_2012Metric,VCC bias,,Review required; no approved procurement list
+C54,1,100nF,,16 V X7R,Device:C,Capacitor_SMD:C_0805_2012Metric,Bootstrap,,Review required; no approved procurement list
+C55,1,47uF,,10 V X5R,Device:C,Capacitor_SMD:C_1210_3225Metric,,,Review required; no approved procurement list
+C56,1,47uF,,10 V X5R,Device:C,Capacitor_SMD:C_1210_3225Metric,,,Review required; no approved procurement list
+C57,1,47uF,,10 V X5R,Device:C,Capacitor_SMD:C_1210_3225Metric,,,Review required; no approved procurement list
+C58,1,47uF,,10 V X5R,Device:C,Capacitor_SMD:C_1210_3225Metric,,,Review required; no approved procurement list
+C70,1,10uF,,50 V X7R,Device:C,Capacitor_SMD:C_1210_3225Metric,,,Review required; no approved procurement list
+C71,1,10uF,,50 V X7R,Device:C,Capacitor_SMD:C_1210_3225Metric,,,Review required; no approved procurement list
+C72,1,100nF,,50 V X7R,Device:C,Capacitor_SMD:C_0805_2012Metric,HF bypass at VIN pin,,Review required; no approved procurement list
+C73,1,1uF,,16 V X7R,Device:C,Capacitor_SMD:C_0805_2012Metric,VCC bias,,Review required; no approved procurement list
+C74,1,100nF,,16 V X7R,Device:C,Capacitor_SMD:C_0805_2012Metric,Bootstrap,,Review required; no approved procurement list
+C75,1,47uF,,10 V X5R,Device:C,Capacitor_SMD:C_1210_3225Metric,,,Review required; no approved procurement list
+C76,1,47uF,,10 V X5R,Device:C,Capacitor_SMD:C_1210_3225Metric,,,Review required; no approved procurement list
+C77,1,47uF,,10 V X5R,Device:C,Capacitor_SMD:C_1210_3225Metric,,,Review required; no approved procurement list
+C78,1,470uF,,6.3 V,Device:C_Polarized,Capacitor_SMD:CP_Elec_8x10,GSM burst reservoir (<=10 mm from J6),,Review required; no approved procurement list
+C79,1,470uF,,6.3 V,Device:C_Polarized,Capacitor_SMD:CP_Elec_8x10,GSM burst reservoir,,Review required; no approved procurement list
+C90,1,1uF,,50 V X7R,Device:C,Capacitor_SMD:C_1206_3216Metric,,,Review required; no approved procurement list
+C91,1,33uF,,10 V X7R,Device:C,Capacitor_SMD:C_1206_3216Metric,"LM2936 output: 33uF tantalum candidate, 1.1 ohm ESR; verify 0.3-8 ohm over temperature; pin 1 positive",,Review required; no approved procurement list
+C92,1,100nF,,16 V X7R,Device:C,Capacitor_SMD:C_0805_2012Metric,,,Review required; no approved procurement list
+C93,1,4.7uF,,10 V X7R,Device:C,Capacitor_SMD:C_0805_2012Metric,,,Review required; no approved procurement list
+C94,1,100nF,,16 V X7R,Device:C,Capacitor_SMD:C_0805_2012Metric,,,Review required; no approved procurement list
+C95,1,100nF,,16 V X7R,Device:C,Capacitor_SMD:C_0805_2012Metric,U3 bypass,,Review required; no approved procurement list
+C96,1,100nF,,16 V X7R,Device:C,Capacitor_SMD:C_0805_2012Metric,U13 bypass,,Review required; no approved procurement list
+C97,1,100nF,,16 V X7R,Device:C,Capacitor_SMD:C_0805_2012Metric,U15 bypass,,Review required; no approved procurement list
+C98,1,100nF,,16 V X7R,Device:C,Capacitor_SMD:C_0805_2012Metric,,,Review required; no approved procurement list
+C99,1,100nF,,16 V X7R,Device:C,Capacitor_SMD:C_0805_2012Metric,,,Review required; no approved procurement list
+C100,1,10uF,,16 V X7R,Device:C,Capacitor_SMD:C_1210_3225Metric,Local VBUS decoupling at VBUS_J7,,Review required; no approved procurement list
+C101,1,10uF,,16 V X7R,Device:C,Capacitor_SMD:C_1210_3225Metric,Local VBUS decoupling at VBUS_J8,,Review required; no approved procurement list
+C102,1,10uF,,16 V X7R,Device:C,Capacitor_SMD:C_1210_3225Metric,Local VBUS decoupling at VBUS_J9,,Review required; no approved procurement list
+C103,1,10uF,,16 V X7R,Device:C,Capacitor_SMD:C_1210_3225Metric,Local VBUS decoupling at VBUS_J10,,Review required; no approved procurement list
+C104,1,10uF,,16 V X7R,Device:C,Capacitor_SMD:C_1210_3225Metric,Local VBUS decoupling at PIA_VBUS,,Review required; no approved procurement list
+C105,1,10uF,,16 V X7R,Device:C,Capacitor_SMD:C_1210_3225Metric,Local VBUS decoupling at PIB_VBUS,,Review required; no approved procurement list
+D1,1,SMBJ18CA,SMBJ18CA,"18 V standoff, 600 W",Device:D_TVS,Diode_SMD:D_SMB,"Bidirectional TVS, battery side",,Review required; no approved procurement list
+D2,1,SMBJ18CA,SMBJ18CA,"18 V standoff, 600 W",Device:D_TVS,Diode_SMD:D_SMB,"Bidirectional TVS, external side",,Review required; no approved procurement list
+D3,1,SS34,SS34,"40 V, 3 A",Device:D_Schottky,Diode_SMD:D_SMA,Freewheel for cable inductance,,Review required; no approved procurement list
+D4,1,SMAJ5.0CA,SMAJ5.0CA,"5 V standoff, 400 W",Device:D_TVS,Diode_SMD:D_SMA,ESD / hot-plug clamp on PIA_VBUS,,Review required; no approved procurement list
+D5,1,SMAJ5.0CA,SMAJ5.0CA,"5 V standoff, 400 W",Device:D_TVS,Diode_SMD:D_SMA,ESD / hot-plug clamp on PIB_VBUS,,Review required; no approved procurement list
+D6,1,SMAJ5.0CA,SMAJ5.0CA,"5 V standoff, 400 W",Device:D_TVS,Diode_SMD:D_SMA,ESD / hot-plug clamp on 5V_HDR,,Review required; no approved procurement list
+D7,1,SMAJ5.0CA,SMAJ5.0CA,"5 V standoff, 400 W",Device:D_TVS,Diode_SMD:D_SMA,ESD / hot-plug clamp on 5V_USB,,Review required; no approved procurement list
+D8,1,SMAJ3.3CA,SMAJ3.3CA,"3.3 V standoff, 400 W",Device:D_TVS,Diode_SMD:D_SMA,ESD / hot-plug clamp on 3V3,,Review required; no approved procurement list
+F1,1,15A MINI BLADE,Keystone 3568 + 15 A mini blade,,Device:Fuse,Fuse:Fuseholder_Blade_Mini_Keystone_3568,Battery fuse (replaceable),,Review required; no approved procurement list
+F2,1,15A MINI BLADE,Keystone 3568 + 15 A mini blade,,Device:Fuse,Fuse:Fuseholder_Blade_Mini_Keystone_3568,External input fuse (replaceable),,Review required; no approved procurement list
+F10,1,0.5A,Bourns MF-NSMF050-2,"0.5 A hold, 13.2 V",Device:Polyfuse,Fuse:Fuse_1206_3216Metric,P1 resettable fuse,,Review required; no approved procurement list
+F11,1,0.5A,Bourns MF-NSMF050-2,"0.5 A hold, 13.2 V",Device:Polyfuse,Fuse:Fuse_1206_3216Metric,P2 resettable fuse,,Review required; no approved procurement list
+F12,1,0.5A,Bourns MF-NSMF050-2,"0.5 A hold, 13.2 V",Device:Polyfuse,Fuse:Fuse_1206_3216Metric,P3 resettable fuse,,Review required; no approved procurement list
+F13,1,0.5A,Bourns MF-NSMF050-2,"0.5 A hold, 13.2 V",Device:Polyfuse,Fuse:Fuse_1206_3216Metric,P4 resettable fuse,,Review required; no approved procurement list
+F14,1,0.5A,Bourns MF-NSMF050-2,"0.5 A hold, 13.2 V",Device:Polyfuse,Fuse:Fuse_1206_3216Metric,P5 resettable fuse,,Review required; no approved procurement list
+F15,1,0.5A,Bourns MF-NSMF050-2,"0.5 A hold, 13.2 V",Device:Polyfuse,Fuse:Fuse_1206_3216Metric,P6 resettable fuse,,Review required; no approved procurement list
+F16,1,0.5A,Bourns MF-NSMF050-2,"0.5 A hold, 13.2 V",Device:Polyfuse,Fuse:Fuse_1206_3216Metric,P7 resettable fuse,,Review required; no approved procurement list
+F17,1,0.5A,Bourns MF-NSMF050-2,"0.5 A hold, 13.2 V",Device:Polyfuse,Fuse:Fuse_1206_3216Metric,P8 resettable fuse,,Review required; no approved procurement list
+F18,1,0.5A,Bourns MF-NSMF050-2,"0.5 A hold, 13.2 V",Device:Polyfuse,Fuse:Fuse_1206_3216Metric,P9 resettable fuse,,Review required; no approved procurement list
+F19,1,0.5A,Bourns MF-NSMF050-2,"0.5 A hold, 13.2 V",Device:Polyfuse,Fuse:Fuse_1206_3216Metric,P10 resettable fuse,,Review required; no approved procurement list
+F20,1,2A,Littelfuse 1210L200,2 A hold,Device:Polyfuse,Fuse:Fuse_1210_3225Metric,5 V terminal fuse,,Review required; no approved procurement list
+F21,1,1.1A,Bourns MF-MSMF110-2,1.1 A hold,Device:Polyfuse,Fuse:Fuse_1210_3225Metric,J7 resettable fuse,,Review required; no approved procurement list
+F22,1,1.1A,Bourns MF-MSMF110-2,1.1 A hold,Device:Polyfuse,Fuse:Fuse_1210_3225Metric,J8 resettable fuse,,Review required; no approved procurement list
+F23,1,1.1A,Bourns MF-MSMF110-2,1.1 A hold,Device:Polyfuse,Fuse:Fuse_1210_3225Metric,J9 resettable fuse,,Review required; no approved procurement list
+F24,1,1.1A,Bourns MF-MSMF110-2,1.1 A hold,Device:Polyfuse,Fuse:Fuse_1210_3225Metric,J10 resettable fuse,,Review required; no approved procurement list
+F30,1,0.35A,Bourns MF-NSMF035-2,0.35 A hold,Device:Polyfuse,Fuse:Fuse_1206_3216Metric,P11 resettable fuse,,Review required; no approved procurement list
+F31,1,0.35A,Bourns MF-NSMF035-2,0.35 A hold,Device:Polyfuse,Fuse:Fuse_1206_3216Metric,P12 resettable fuse,,Review required; no approved procurement list
+F32,1,0.35A,Bourns MF-NSMF035-2,0.35 A hold,Device:Polyfuse,Fuse:Fuse_1206_3216Metric,P13 resettable fuse,,Review required; no approved procurement list
+F33,1,0.35A,Bourns MF-NSMF035-2,0.35 A hold,Device:Polyfuse,Fuse:Fuse_1206_3216Metric,P14 resettable fuse,,Review required; no approved procurement list
+F34,1,0.35A,Bourns MF-NSMF035-2,0.35 A hold,Device:Polyfuse,Fuse:Fuse_1206_3216Metric,P15 resettable fuse,,Review required; no approved procurement list
+F35,1,0.35A,Bourns MF-NSMF035-2,0.35 A hold,Device:Polyfuse,Fuse:Fuse_1206_3216Metric,P16 resettable fuse,,Review required; no approved procurement list
+F36,1,0.35A,Bourns MF-NSMF035-2,0.35 A hold,Device:Polyfuse,Fuse:Fuse_1206_3216Metric,P17 resettable fuse,,Review required; no approved procurement list
+F37,1,0.35A,Bourns MF-NSMF035-2,0.35 A hold,Device:Polyfuse,Fuse:Fuse_1206_3216Metric,P18 resettable fuse,,Review required; no approved procurement list
+F38,1,0.35A,Bourns MF-NSMF035-2,0.35 A hold,Device:Polyfuse,Fuse:Fuse_1206_3216Metric,P19 resettable fuse,,Review required; no approved procurement list
+F39,1,0.35A,Bourns MF-NSMF035-2,0.35 A hold,Device:Polyfuse,Fuse:Fuse_1206_3216Metric,P20 resettable fuse,,Review required; no approved procurement list
+F40,1,1.5A,Littelfuse 1210L150,1.5 A hold,Device:Polyfuse,Fuse:Fuse_1210_3225Metric,3.3 V terminal fuse,,Review required; no approved procurement list
+FID1,1,Fiducial,,,Mechanical:Fiducial,Fiducial:Fiducial_1mm_Mask2mm,Pick-and-place fiducial,,Review required; no approved procurement list
+FID2,1,Fiducial,,,Mechanical:Fiducial,Fiducial:Fiducial_1mm_Mask2mm,Pick-and-place fiducial,,Review required; no approved procurement list
+FID3,1,Fiducial,,,Mechanical:Fiducial,Fiducial:Fiducial_1mm_Mask2mm,Pick-and-place fiducial,,Review required; no approved procurement list
+H1,1,M3,,,Mechanical:MountingHole_Pad,MountingHole:MountingHole_3.2mm_M3_Pad_Via,"M3 mounting hole, grounded",,Review required; no approved procurement list
+H2,1,M3,,,Mechanical:MountingHole_Pad,MountingHole:MountingHole_3.2mm_M3_Pad_Via,"M3 mounting hole, grounded",,Review required; no approved procurement list
+H3,1,M3,,,Mechanical:MountingHole_Pad,MountingHole:MountingHole_3.2mm_M3_Pad_Via,"M3 mounting hole, grounded",,Review required; no approved procurement list
+H4,1,M3,,,Mechanical:MountingHole_Pad,MountingHole:MountingHole_3.2mm_M3_Pad_Via,"M3 mounting hole, grounded",,Review required; no approved procurement list
+J1,1,XT60 BATTERY,AMASS XT60-M,30 A,Connector_Generic:Conn_01x02,Connector_AMASS:AMASS_XT60-M_1x02_P7.20mm_Vertical,4S Li-ion battery input,,Review required; no approved procurement list
+J2,1,EXT 12V TERMINAL,Phoenix 1715721,13.5 A,Connector_Generic:Conn_01x02,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal","External / ground power, screw terminal",,Review required; no approved procurement list
+J3,1,RBF ARMING,JST SM02B-GHS-TB,,Connector_Generic:Conn_01x02,Connector_JST:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal,Remove-before-flight: shorting plug fitted = all rails OFF,,Review required; no approved procurement list
+J4,1,USB-C PI5-A,GCT USB4105-GF-A,5 A (verify),Connector:USB_C_Receptacle_USB2.0_16P,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,Power to Raspberry Pi 5 #A,,Review required; no approved procurement list
+J5,1,USB-C PI5-B,GCT USB4105-GF-A,5 A (verify),Connector:USB_C_Receptacle_USB2.0_16P,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,Power to Raspberry Pi 5 #B,,Review required; no approved procurement list
+J6,1,GSM 4V0 TERMINAL,Phoenix 1715721,,Connector_Generic:Conn_01x02,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",GSM modem supply (SIM800 / SIM7600),,Review required; no approved procurement list
+J7,1,USB-A 5V #1,TE 292303-7,,Connector:USB_A,Connector_USB:USB_A_TE_292303-7_Horizontal,5 V USB-A charge port (D+ shorted to D- = BC1.2 DCP),,Review required; no approved procurement list
+J8,1,USB-A 5V #2,TE 292303-7,,Connector:USB_A,Connector_USB:USB_A_TE_292303-7_Horizontal,5 V USB-A charge port (D+ shorted to D- = BC1.2 DCP),,Review required; no approved procurement list
+J9,1,USB-A 5V #3,TE 292303-7,,Connector:USB_A,Connector_USB:USB_A_TE_292303-7_Horizontal,5 V USB-A charge port (D+ shorted to D- = BC1.2 DCP),,Review required; no approved procurement list
+J10,1,USB-A 5V #4,TE 292303-7,,Connector:USB_A,Connector_USB:USB_A_TE_292303-7_Horizontal,5 V USB-A charge port (D+ shorted to D- = BC1.2 DCP),,Review required; no approved procurement list
+J11,1,HEATER TERMINAL,Phoenix 1715721,,Connector_Generic:Conn_01x02,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal","Switched battery output (heater), 3 A",,Review required; no approved procurement list
+J12,1,SWD,,,Connector_Generic:Conn_02x05_Odd_Even,Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD,ARM Cortex 10-pin SWD,,Review required; no approved procurement list
+J13,1,5V OUT TERMINAL,Phoenix 1715721,,Connector_Generic:Conn_01x02,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",5 V screw terminal output,,Review required; no approved procurement list
+J14,1,3V3 OUT TERMINAL,Phoenix 1715721,,Connector_Generic:Conn_01x02,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",3.3 V screw terminal output,,Review required; no approved procurement list
+J15,1,BATT NTC,JST SM02B-GHS-TB,,Connector_Generic:Conn_01x02,Connector_JST:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal,Battery 10k NTC thermistor,,Review required; no approved procurement list
+J16,1,PI5-A LINK,JST SM06B-GHS-TB,,Connector_Generic:Conn_01x06,Connector_JST:JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal,"To Pi A: 2=MCU TX->Pi RXD, 3=MCU RX<-Pi TXD, 4=shutdown req, 5=heartbeat",,Review required; no approved procurement list
+J17,1,PI5-B LINK,JST SM06B-GHS-TB,,Connector_Generic:Conn_01x06,Connector_JST:JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal,To Pi B (same pinout as J16),,Review required; no approved procurement list
+J18,1,TELEMETRY,JST SM04B-GHS-TB,,Connector_Generic:Conn_01x04,Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal,Telemetry UART to host,,Review required; no approved procurement list
+J20,1,DC JACK 5.5x2.1,CUI PJ-063AH,5 A,Connector:Barrel_Jack,Connector_BarrelJack:BarrelJack_CUI_PJ-063AH_Horizontal,Bench adapter input (max 5 A),,Review required; no approved procurement list
+L1,1,6.8uH,Coilcraft XAL7030-682,Isat > 6 A,Device:L,Inductor_SMD:L_Coilcraft_XAL7030-682,Buck inductor,,Review required; no approved procurement list
+L2,1,6.8uH,Coilcraft XAL7030-682,Isat > 6 A,Device:L,Inductor_SMD:L_Coilcraft_XAL7030-682,Buck inductor,,Review required; no approved procurement list
+LED1,1,Green,,,Device:LED,LED_SMD:LED_0805_2012Metric,VBUS indicator,,Review required; no approved procurement list
+LED2,1,Green,,,Device:LED,LED_SMD:LED_0805_2012Metric,PIA_VBUS indicator,,Review required; no approved procurement list
+LED3,1,Green,,,Device:LED,LED_SMD:LED_0805_2012Metric,PIB_VBUS indicator,,Review required; no approved procurement list
+LED4,1,Green,,,Device:LED,LED_SMD:LED_0805_2012Metric,5V_AUX indicator,,Review required; no approved procurement list
+LED5,1,Green,,,Device:LED,LED_SMD:LED_0805_2012Metric,3V3 indicator,,Review required; no approved procurement list
+LED6,1,Green,,,Device:LED,LED_SMD:LED_0805_2012Metric,4V0 indicator,,Review required; no approved procurement list
+LED7,1,Green,,,Device:LED,LED_SMD:LED_0805_2012Metric,3V3_RF indicator,,Review required; no approved procurement list
+LED8,1,Amber,,,Device:LED,LED_SMD:LED_0805_2012Metric,VBUS_SW indicator,,Review required; no approved procurement list
+LED9,1,Blue,,,Device:LED,LED_SMD:LED_0805_2012Metric,LED_STAT indicator,,Review required; no approved procurement list
+LED10,1,Red,,,Device:LED,LED_SMD:LED_0805_2012Metric,LED_FLT indicator,,Review required; no approved procurement list
+LED11,1,Green,,,Device:LED,LED_SMD:LED_0805_2012Metric,3V3_AON indicator,,Review required; no approved procurement list
+LED12,1,Green,,,Device:LED,LED_SMD:LED_0805_2012Metric,5V_HDR indicator,,Review required; no approved procurement list
+LED13,1,Green,,,Device:LED,LED_SMD:LED_0805_2012Metric,5V_USB indicator,,Review required; no approved procurement list
+LED14,1,Green,,,Device:LED,LED_SMD:LED_0805_2012Metric,3V3 indicator,,Review required; no approved procurement list
+P1,1,5V P1,,,Connector_Generic:Conn_01x02,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"5 V sensor port: pin1 +5 V (square), pin2 GND",,Review required; no approved procurement list
+P2,1,5V P2,,,Connector_Generic:Conn_01x02,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"5 V sensor port: pin1 +5 V (square), pin2 GND",,Review required; no approved procurement list
+P3,1,5V P3,,,Connector_Generic:Conn_01x02,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"5 V sensor port: pin1 +5 V (square), pin2 GND",,Review required; no approved procurement list
+P4,1,5V P4,,,Connector_Generic:Conn_01x02,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"5 V sensor port: pin1 +5 V (square), pin2 GND",,Review required; no approved procurement list
+P5,1,5V P5,,,Connector_Generic:Conn_01x02,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"5 V sensor port: pin1 +5 V (square), pin2 GND",,Review required; no approved procurement list
+P6,1,5V P6,,,Connector_Generic:Conn_01x02,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"5 V sensor port: pin1 +5 V (square), pin2 GND",,Review required; no approved procurement list
+P7,1,5V P7,,,Connector_Generic:Conn_01x02,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"5 V sensor port: pin1 +5 V (square), pin2 GND",,Review required; no approved procurement list
+P8,1,5V P8,,,Connector_Generic:Conn_01x02,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"5 V sensor port: pin1 +5 V (square), pin2 GND",,Review required; no approved procurement list
+P9,1,5V P9,,,Connector_Generic:Conn_01x02,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"5 V sensor port: pin1 +5 V (square), pin2 GND",,Review required; no approved procurement list
+P10,1,5V P10,,,Connector_Generic:Conn_01x02,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"5 V sensor port: pin1 +5 V (square), pin2 GND",,Review required; no approved procurement list
+P11,1,3V3 P11,,,Connector_Generic:Conn_01x02,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"3.3 V sensor port: pin1 +3.3 V (square), pin2 GND",,Review required; no approved procurement list
+P12,1,3V3 P12,,,Connector_Generic:Conn_01x02,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"3.3 V sensor port: pin1 +3.3 V (square), pin2 GND",,Review required; no approved procurement list
+P13,1,3V3 P13,,,Connector_Generic:Conn_01x02,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"3.3 V sensor port: pin1 +3.3 V (square), pin2 GND",,Review required; no approved procurement list
+P14,1,3V3 P14,,,Connector_Generic:Conn_01x02,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"3.3 V sensor port: pin1 +3.3 V (square), pin2 GND",,Review required; no approved procurement list
+P15,1,3V3 P15,,,Connector_Generic:Conn_01x02,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"3.3 V sensor port: pin1 +3.3 V (square), pin2 GND",,Review required; no approved procurement list
+P16,1,3V3 P16,,,Connector_Generic:Conn_01x02,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"3.3 V sensor port: pin1 +3.3 V (square), pin2 GND",,Review required; no approved procurement list
+P17,1,3V3 P17,,,Connector_Generic:Conn_01x02,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"3.3 V sensor port: pin1 +3.3 V (square), pin2 GND",,Review required; no approved procurement list
+P18,1,3V3 P18,,,Connector_Generic:Conn_01x02,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"3.3 V sensor port: pin1 +3.3 V (square), pin2 GND",,Review required; no approved procurement list
+P19,1,3V3 P19,,,Connector_Generic:Conn_01x02,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"3.3 V sensor port: pin1 +3.3 V (square), pin2 GND",,Review required; no approved procurement list
+P20,1,3V3 P20,,,Connector_Generic:Conn_01x02,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"3.3 V sensor port: pin1 +3.3 V (square), pin2 GND",,Review required; no approved procurement list
+P21,1,3V3_RF GPS,,,Connector_Generic:Conn_01x02,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,Low-noise 3.3 V for GPS module,,Review required; no approved procurement list
+P22,1,3V3_RF LORA,,,Connector_Generic:Conn_01x02,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,Low-noise 3.3 V for LORA module,,Review required; no approved procurement list
+Q1,1,PSMN5R2-60YL,PSMN5R2-60YLX,"60 V, 5.2 mOhm",Transistor_FET:PSMN5R2-60YL,Package_TO_SOT_SMD:LFPAK56,Ideal-diode N-MOSFET,,Review required; no approved procurement list
+Q2,1,PSMN5R2-60YL,PSMN5R2-60YLX,"60 V, 5.2 mOhm",Transistor_FET:PSMN5R2-60YL,Package_TO_SOT_SMD:LFPAK56,Ideal-diode N-MOSFET,,Review required; no approved procurement list
+Q3,1,FDS9435A,FDS9435A,"-30 V, -5.3 A",Transistor_FET:FDS9435A,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,High-side P-MOSFET heater switch,,Review required; no approved procurement list
+Q4,1,2N7002,2N7002,,Transistor_FET:2N7002,Package_TO_SOT_SMD:SOT-23,Gate driver,,Review required; no approved procurement list
+R1,1,5m,WSL25125L000FEA,"1%, 2 W",Device:R,Resistor_SMD:R_2512_6332Metric,VBUS current shunt (Kelvin to U3 ch1),,Review required; no approved procurement list
+R2,1,3k3,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,LED1 current limit,,Review required; no approved procurement list
+R10,1,10m,WSL2512R0100FEA,"1%, 2 W",Device:R,Resistor_SMD:R_2512_6332Metric,Pi A current shunt (U3 ch2),,Review required; no approved procurement list
+R11,1,5k90,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,"RFBT (VREF 0.795 V, verify)",,Review required; no approved procurement list
+R12,1,1k07,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,RFBB -> 5.18 V,,Review required; no approved procurement list
+R13,1,100k,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,Rail OFF by default,,Review required; no approved procurement list
+R14,1,10k,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,Rp: advertise 3 A; no USB-PD negotiation,,Review required; no approved procurement list
+R15,1,10k,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,Rp: advertise 3 A,,Review required; no approved procurement list
+R16,1,1k,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,LED2 current limit,,Review required; no approved procurement list
+R20,1,10m,WSL2512R0100FEA,"1%, 2 W",Device:R,Resistor_SMD:R_2512_6332Metric,Pi B current shunt (U3 ch3),,Review required; no approved procurement list
+R21,1,5k90,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,"RFBT (VREF 0.795 V, verify)",,Review required; no approved procurement list
+R22,1,1k07,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,RFBB -> 5.18 V,,Review required; no approved procurement list
+R23,1,100k,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,Rail OFF by default,,Review required; no approved procurement list
+R24,1,10k,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,Rp: advertise 3 A; no USB-PD negotiation,,Review required; no approved procurement list
+R25,1,10k,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,Rp: advertise 3 A,,Review required; no approved procurement list
+R26,1,1k,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,LED3 current limit,,Review required; no approved procurement list
+R30,1,10m,WSL2512R0100FEA,"1%, 2 W",Device:R,Resistor_SMD:R_2512_6332Metric,5V_AUX current shunt (U13 ch1),,Review required; no approved procurement list
+R31,1,5k62,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,RFBT,,Review required; no approved procurement list
+R32,1,1k07,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,RFBB -> 4.97 V,,Review required; no approved procurement list
+R33,1,100k,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,Rail OFF by default,,Review required; no approved procurement list
+R34,1,1k,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,LED4 current limit,,Review required; no approved procurement list
+R35,1,60.4k,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,Set for 2.5 A per TPS2592 datasheet,,Review required; no approved procurement list
+R36,1,100k,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,Group OFF by default,,Review required; no approved procurement list
+R37,1,93.1k,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,Set for 3.5 A per TPS2592 datasheet,,Review required; no approved procurement list
+R38,1,100k,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,Group OFF by default,,Review required; no approved procurement list
+R39,1,1k,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,LED7 current limit,,Review required; no approved procurement list
+R40,1,10m,WSL2512R0100FEA,"1%, 2 W",Device:R,Resistor_SMD:R_2512_6332Metric,3V3 current shunt,,Review required; no approved procurement list
+R41,1,100k,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,RFBT (VREF 1.0 V),,Review required; no approved procurement list
+R42,1,43k2,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,RFBB -> 3.31 V,,Review required; no approved procurement list
+R43,1,100k,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,Rail OFF by default,,Review required; no approved procurement list
+R44,1,470,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,LED5 current limit,,Review required; no approved procurement list
+R50,1,10m,WSL2512R0100FEA,"1%, 2 W",Device:R,Resistor_SMD:R_2512_6332Metric,4V0 current shunt,,Review required; no approved procurement list
+R51,1,100k,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,RFBT (VREF 1.0 V),,Review required; no approved procurement list
+R52,1,33k2,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,RFBB -> 4.01 V,,Review required; no approved procurement list
+R53,1,100k,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,Rail OFF by default,,Review required; no approved procurement list
+R54,1,680,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,LED6 current limit,,Review required; no approved procurement list
+R60,1,10k,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,P-FET gate pull-up (OFF),,Review required; no approved procurement list
+R61,1,4k7,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,Sets Vgs ~ -11.6 V at 17 V,,Review required; no approved procurement list
+R62,1,100k,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,Heater OFF by default,,Review required; no approved procurement list
+R63,1,3k3,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,LED8 current limit,,Review required; no approved procurement list
+R70,1,470,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,LED9 current limit,,Review required; no approved procurement list
+R71,1,470,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,LED10 current limit,,Review required; no approved procurement list
+R72,1,4k7,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,I2C pull-up,,Review required; no approved procurement list
+R73,1,4k7,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,I2C pull-up,,Review required; no approved procurement list
+R74,1,10k,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,Open-drain pull-up,,Review required; no approved procurement list
+R75,1,10k,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,Open-drain pull-up,,Review required; no approved procurement list
+R76,1,100k,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,VBUS divider (17 V -> 1.55 V),,Review required; no approved procurement list
+R77,1,10k,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,VBUS divider,,Review required; no approved procurement list
+R78,1,10k,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,Battery NTC divider (10k NTC),,Review required; no approved procurement list
+R79,1,10k,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,SYS_EN pull-up,,Review required; no approved procurement list
+R80,1,1k,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,LED11 current limit,,Review required; no approved procurement list
+R81,1,1k,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,LED12 current limit,,Review required; no approved procurement list
+R82,1,1k,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,LED13 current limit,,Review required; no approved procurement list
+R83,1,470,,"1%, 0.125 W",Device:R,Resistor_SMD:R_0805_2012Metric,LED14 current limit,,Review required; no approved procurement list
+SW1,1,RESET,TE FSMSM / C&K TL3342,,Switch:SW_Push,Button_Switch_SMD:SW_SPST_TL3342,Supervisor reset,,Review required; no approved procurement list
+TP1,1,VBUS,,,Connector:TestPoint,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm,Test point VBUS,,Review required; no approved procurement list
+TP2,1,PIA_VBUS,,,Connector:TestPoint,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm,Test point PIA_VBUS,,Review required; no approved procurement list
+TP3,1,PIB_VBUS,,,Connector:TestPoint,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm,Test point PIB_VBUS,,Review required; no approved procurement list
+TP4,1,5V_AUX,,,Connector:TestPoint,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm,Test point 5V_AUX,,Review required; no approved procurement list
+TP5,1,3V3,,,Connector:TestPoint,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm,Test point 3V3,,Review required; no approved procurement list
+TP6,1,4V0,,,Connector:TestPoint,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm,Test point 4V0,,Review required; no approved procurement list
+TP7,1,3V3_RF,,,Connector:TestPoint,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm,Test point 3V3_RF,,Review required; no approved procurement list
+TP8,1,3V3_AON,,,Connector:TestPoint,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm,Test point 3V3_AON,,Review required; no approved procurement list
+TP9,1,GND,,,Connector:TestPoint,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm,Test point GND,,Review required; no approved procurement list
+TP10,1,GND,,,Connector:TestPoint,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm,Test point GND,,Review required; no approved procurement list
+U1,1,LM74700-Q1,LM74700QDBVRQ1,3.2-65 V,Power_Management:LM74700,Package_TO_SOT_SMD:SOT-23-6,Ideal-diode controller (reverse polarity + OR-ing),,Review required; no approved procurement list
+U2,1,LM74700-Q1,LM74700QDBVRQ1,3.2-65 V,Power_Management:LM74700,Package_TO_SOT_SMD:SOT-23-6,Ideal-diode controller (reverse polarity + OR-ing),,Review required; no approved procurement list
+U3,1,INA3221,INA3221AIRGVR,,Power_Management:INA3221,Package_DFN_QFN:Texas_RGV0016A_VQFN-16-1EP_4x4mm_P0.65mm_EP2.1x2.1mm,"3-ch current/voltage monitor, I2C 0x40",,Review required; no approved procurement list
+U4,1,LMZ13608,LMZ13608TZ/NOPB,"6-36 V in, 8 A",Regulator_Switching:LMZ13608,Package_TO_SOT_SMD:Texas_NDY0011A,"Pi 5 #A buck power module, set 5.18 V",,Review required; no approved procurement list
+U5,1,LMZ13608,LMZ13608TZ/NOPB,"6-36 V in, 8 A",Regulator_Switching:LMZ13608,Package_TO_SOT_SMD:Texas_NDY0011A,"Pi 5 #B buck power module, set 5.18 V",,Review required; no approved procurement list
+U6,1,LMZ13608,LMZ13608TZ/NOPB,"6-36 V in, 8 A",Regulator_Switching:LMZ13608,Package_TO_SOT_SMD:Texas_NDY0011A,5 V auxiliary buck module,,Review required; no approved procurement list
+U7,1,LMR33630ADDA,LMR33630ADDAR,"3.8-36 V in, 3 A",Regulator_Switching:LMR33630ADDA,Package_SO:Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias,"3V3 synchronous buck, 400 kHz",,Review required; no approved procurement list
+U8,1,LMR33630ADDA,LMR33630ADDAR,"3.8-36 V in, 3 A",Regulator_Switching:LMR33630ADDA,Package_SO:Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias,"4V0 synchronous buck, 400 kHz",,Review required; no approved procurement list
+U9,1,LP5907MFX-3.3,LP5907MFX-3.3/NOPB,250 mA,Regulator_Linear:LP5907MFX-3.3,Package_TO_SOT_SMD:SOT-23-5,Ultra-low-noise LDO for GPS / LoRa,,Review required; no approved procurement list
+U10,1,TPS259230,TPS259230DRCR,"4.5-5.5 V, 6.1 V clamp",Power_Management:TPS2592xx,Package_SON:VSON-10-1EP_3x3mm_P0.5mm_EP1.65x2.4mm_ThermalVias,"eFuse: 5 V header group, limit 2.5 A",,Review required; no approved procurement list
+U11,1,TPS259230,TPS259230DRCR,"4.5-5.5 V, 6.1 V clamp",Power_Management:TPS2592xx,Package_SON:VSON-10-1EP_3x3mm_P0.5mm_EP1.65x2.4mm_ThermalVias,"eFuse: USB-A group, limit 3.5 A",,Review required; no approved procurement list
+U13,1,INA3221,INA3221AIRGVR,,Power_Management:INA3221,Package_DFN_QFN:Texas_RGV0016A_VQFN-16-1EP_4x4mm_P0.65mm_EP2.1x2.1mm,"3-ch current/voltage monitor, I2C 0x41",,Review required; no approved procurement list
+U14,1,STM32G071KBT6,STM32G071KBT6,,MCU_ST_STM32G0:STM32G071KBTx,Package_QFP:LQFP-32_7x7mm_P0.8mm,EPS supervisor MCU (pin map: see README),,Review required; no approved procurement list
+U15,1,TMP117AIDRV,TMP117AIDRVR,,Sensor_Temperature:TMP117xxDRV,Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm,"Board temperature, I2C 0x48",,Review required; no approved procurement list
+U17,1,LM2936MP-3.3,LM2936MP-3.3/NOPB,50 mA,Regulator_Linear:LM2936-3.3,Package_TO_SOT_SMD:SOT-223-3_TabPin2,Always-on 3.3 V for supervisor (40 V input),,Review required; no approved procurement list
