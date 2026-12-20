@@ -1,10 +1,10 @@
-﻿# EPS Power Module PCB
+# EPS Power Module PCB
 
 A four-layer, STM32-based electrical power system (EPS) for centralized DC power distribution, supervision and monitoring of embedded computing, sensor and communication subsystems.
 
 **Revision A | Designed by Merugumala Rabbuni**
 
-![EPS Power Module Rev A - KiCad 3D render](images/EPS_RevA_3D.png)
+![EPS Power Module Rev A - angled 3D view](images/Angled%203D%20view.png)
 
 ## What this board does
 
@@ -42,6 +42,24 @@ All voltages are nominal design values. Current figures are component/protection
 | J11 | Switched input voltage | Heater branch; load capacity unvalidated |
 
 Input J1: 10-17 V DC. J2: nominal 12 V DC. Use only one source. J20 barrel input is **DO NOT USE** pending dedicated protection validation.
+
+## PCB gallery
+
+| Front view | Rear view |
+|---|---|
+| ![Front view](images/Front%20view.png) | ![Rear view](images/Rear%20view.png) |
+
+### Connector-side view
+
+![Connector-side view](images/Connector-side%20view.png)
+
+### PCB routing
+
+![PCB routing](images/PCB%20routing.png)
+
+### Complete electrical schematic
+
+![Complete electrical schematic](images/Complete%20electrical%20schematic.png)
 
 ## Project files
 
